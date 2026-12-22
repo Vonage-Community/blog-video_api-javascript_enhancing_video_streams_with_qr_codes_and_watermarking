@@ -17,7 +17,7 @@
   "license": "ISC",
   "dependencies": {
     "@vonage/client-sdk-video": "^2.29.3",
-    "@vonage/media-processor": "^2.0.3",
+    "@vonage/media-processor": "^3.0.0",
     "express": "^5.0.0"
   },
   "devDependencies": {
